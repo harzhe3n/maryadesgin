@@ -12,7 +12,7 @@ const SHOP = {
   currencyKu: "دینار",
   sizes: ["S", "M", "L", "XL"],
   defaultSize: "M",
-  defaultLanguage: "en", // language new visitors see first: "en" English, "ku" Kurdish
+  defaultLanguage: "ku", // language new visitors see first: "ku" Kurdish, "en" English
   featured: "folk",      // the hoodie that turns as people scroll (use an id from below)
 };
 
