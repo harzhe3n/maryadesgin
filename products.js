@@ -26,7 +26,7 @@ const PRODUCTS = [
   {
     id: "aerial",
     name: "Spiderman & Gwen",
-    title: ["Aerial", "Dancers"],
+    title: ["Spiderman", "& Gwen"],
     price: 25000,
     firstView: "back",
     description:
