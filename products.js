@@ -25,19 +25,19 @@ const SHOP = {
 const PRODUCTS = [
   {
     id: "aerial",
-    name: "Aerial Dancers",
+    name: "Spiderman & Gwen",
     title: ["Aerial", "Dancers"],
     price: 25000,
     firstView: "back",
     description:
-      "Two aerialists share a single rope. One is still climbing, the other lets go into a long, falling arch.",
+      "Spiderman trying to save gwen from falling, while she swings down on the rope like a bird.",
     frontNote: "A small version of the scene on the chest.",
     backNote: "The full rope and both figures, down the spine.",
     ku: {
-      name: "سەماکارانی ئاسمان",
-      title: ["سەماکارانی", "ئاسمان"],
+      name: "سپایدەرمان و گوێن",
+      title: ["گوێن", "سپایدەرمان"],
       description:
-        "دوو سەماکار بە یەک پەتەوە. یەکێکیان هێشتا سەردەکەوێت، ئەوی تریان خۆی بەرداوەتەوە و جەستەی وەک کەوان چەماوەتەوە.",
+        "سپایدەرمان هەوڵدەدات گوین لە کەوتن ڕزگار بکات، لە کاتێکدا ئەو وەک باڵندەیەک لەسەر پەتەکە دەسوڕێتەوە بۆ خوارەوە.",
       frontNote: "وێنەیەکی بچووکی دیزاینەکە لەسەر سنگ.",
       backNote: "پەتەکە و هەردوو سەماکارەکە بە درێژایی پشت.",
     },
