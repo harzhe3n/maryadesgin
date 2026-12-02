@@ -30,16 +30,16 @@ const PRODUCTS = [
     price: 25000,
     firstView: "back",
     description:
-      "Spiderman trying to save gwen from falling, while she swings down on the rope like a bird.",
+      "Spiderman trying to save Gwen from falling, while she swings down on the rope like a bird.",
     frontNote: "A small version of the scene on the chest.",
-    backNote: "The full rope and both figures, down the spine.",
+    backNote: "Spiderman, Gwen and the rope, down the spine.",
     ku: {
       name: "سپایدەرمان و گوێن",
       title: ["گوێن", "سپایدەرمان"],
       description:
-        "سپایدەرمان هەوڵدەدات گوین لە کەوتن ڕزگار بکات، لە کاتێکدا ئەو وەک باڵندەیەک لەسەر پەتەکە دەسوڕێتەوە بۆ خوارەوە.",
+        "سپایدەرمان هەوڵدەدات گوێن لە کەوتن ڕزگار بکات، لە کاتێکدا ئەو وەک باڵندەیەک لەسەر پەتەکە دەسوڕێتەوە بۆ خوارەوە.",
       frontNote: "وێنەیەکی بچووکی دیزاینەکە لەسەر سنگ.",
-      backNote: "پەتەکە و هەردوو سەماکارەکە بە درێژایی پشت.",
+      backNote: "سپایدەرمان و گوێن و پەتەکە، بە درێژایی پشت.",
     },
     colors: [
       { id: "black", name: "Black", ku: "ڕەش", front: "images/aerial-black-front.webp", back: "images/aerial-black-back.webp" },
